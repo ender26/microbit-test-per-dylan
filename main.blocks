@@ -1,0 +1,19 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="RadioMessage" id="g{FAF03FN6/bECDd^+u/">0message1</variable><variable type="RadioMessage" id="c]dr|OBNHQ_3H?rPeBDv">0message2</variable></variables><block type="pxt-on-start" id="/9(+4X6ln0my^Jel7[^p" x="0" y="0"><statement name="HANDLER"><block type="radio_set_group" id=";pn$}GO^+(unuje*-`+w"><value name="ID"><shadow type="math_number_minmax" id="I4kB[{5N;|]MA-?|ep%i"><mutation min="0" max="255" label="Id" precision="0"></mutation><field name="SLIDER">1</field></shadow></value><next><block type="music_set_built_in_speaker_enable" id="YdUsMT|^A=kXUW-!:7_U"><value name="enabled"><shadow type="toggleOnOff" id="b?t;u8]EGBmZ{i)Q^JU("><field name="on">true</field></shadow></value><next><block type="record_setMicGain" id="EH|uWfg{O5yGb{1M0a?M"><field name="gain">record.AudioLevels.High</field></block></next></block></next></block></statement></block><block type="device_forever" id="0Zt:j$$D/=H_b-M5j;fO" x="370" y="-13"><statement name="HANDLER"><block type="device_show_leds" id="`|G9fShpg+=M]j]e8P%{"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . # . . 
+        . . # . .
+        `</field><next><block type="device_show_leds" id="}uAZUb215k9!^I9%td]i"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="device_show_leds" id="R/uGC6@81U#G(g(pdERu"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . # . # 
+        # . # . # 
+        . . # . .
+        `</field></block></next></block></next></block></statement></block><block type="radioOnMessageReceived" id="[nsHwknUt?WA:hHB.=5$" x="596" y="66"><value name="msg"><shadow type="radioMessageCode" id="sg:c4YQSjh@g[o?#SX%X"><field name="MEMBER">message1</field></shadow></value><statement name="HANDLER"><block type="record_startRecording" id="?%pzH08?BcX5=X:2BTBo"><field name="mode">record.BlockingState.Blocking</field></block></statement></block><block type="radioOnMessageReceived" id="1$cc)TrM^/6./37K8cBS" x="593" y="197"><value name="msg"><shadow type="radioMessageCode" id="/VJA2,IO`?6VN.M^Zj,h"><field name="MEMBER">0message2</field></shadow></value><statement name="HANDLER"><block type="record_playAudio" id="s3:k!7M5$U@dZ0eW)t){"><field name="mode">record.BlockingState.Blocking</field></block></statement></block><block type="device_button_event" id="tb=T}.?kTB~4j^m0oR1R" x="24" y="238"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="radioBroadcastMessage" id="-Q)}S6wbpa]g}uC=ngfw"><value name="msg"><shadow type="radioMessageCode" id="E8NhVJ*A{P#5Upas=?TD"><field name="MEMBER">message1</field></shadow></value></block></statement></block><block type="device_button_event" id=".MLlRj5@+GQc]w+-S0?0" x="18" y="419"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="radioBroadcastMessage" id="hzj-JG18W5~Riyz(/=uM"><value name="msg"><shadow type="radioMessageCode" id="Z3.AE:Z9vpSgWY12W@ZR"><field name="MEMBER">0message2</field></shadow></value></block></statement></block></xml>
